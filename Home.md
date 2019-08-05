@@ -51,12 +51,17 @@
     ```
     | address | data | data | data | address | data | data | data | ...
     ```
-  * プロトコルによってはタイムアウトを作成する
-    * 2メッセージ程度の空白を想定
+* プロトコルによってはタイムアウトを作成する
+  * 2メッセージ程度の空白を想定
       ```
-      | address | data | data |      |      | data | data |
+      | address | data | data |      |      | data | data |...
                                             |-> timeout, other segments
       ```
+* 2つを組み合わせてもよい
+  ```
+  | address | data | data |      |      | address | data | data | ...
+                                        |-> timeout, other segments
+  ```
 
 ### 通信規格について(推奨設定)
 
