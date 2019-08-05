@@ -86,7 +86,7 @@
 * ただし、受信したところまでの動作が定義されている場合は、その動作を実行する
     ```
     | address |~| data |~~~| address |~| data |~| data |~| data |~~~~
-                       |<- discard or execute 
+                           |<- discard or execute 
     ```
 * 指定した数のデータが到着し次第、規定された動作を実行する
   * 3つのデータで動作する場合
